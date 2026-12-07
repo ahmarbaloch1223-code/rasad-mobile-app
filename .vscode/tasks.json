@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start Expo Android",
+			"type": "shell",
+			"command": "npm run android",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Restart Expo Android",
+			"type": "shell",
+			"command": "npm run android",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

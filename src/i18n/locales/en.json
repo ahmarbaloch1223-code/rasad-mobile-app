@@ -1,0 +1,10 @@
+{
+  "app": { "name": "Rasad" },
+  "common": {
+    "continue": "Continue",
+    "retry": "Try again",
+    "loading": "Loading…",
+    "offline": "You are offline. Showing saved information."
+  },
+  "gallery": { "title": "Component gallery", "subtitle": "Rasad primitives in the active theme" }
+}
